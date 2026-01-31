@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>System Security Scan</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  body{
+    background:black;
+    color:#00ff00;
+    font-family:monospace;
+    margin:0;
+    padding:20px;
+  }
+  .red{color:red;}
+  .big{font-size:36px;}
+  .blink{animation:blink 0.8s infinite;}
+  .jump{animation:jump 0.6s infinite;}
+  @keyframes blink{50%{opacity:0;}}
+  @keyframes jump{50%{transform:translateY(-10px);}}
+  .box{white-space:pre-line; font-size:16px;}
+</style>
+</head>
+
+<body>
+<h1 class="red big" style="text-align:center;">⚠ SYSTEM SECURITY SCAN ⚠</h1>
+
+<div id="out" class="box"></div>
+
+<script>
+const deviceName = "Redmi";     // 🔴 Device name
+const victimName = "Nirjona";   // 👤 Victim
+
+const out = document.getElementById("out");
+
+function add(t, d=500){
+  setTimeout(()=>{ out.innerHTML += t + "\n"; }, d);
+}
+
+let t = 0;
+function step(text, delay=500){
+  t += delay;
+  setTimeout(()=>{ out.innerHTML += text + "\n"; }, t);
+}
+
+// --- SAME FLOW AS MOFIZ ---
+step("Initializing scan...");
+step("Device Name : " + deviceName);
+step("Victim : " + victimName);
+step("--------------------------------");
+
+step("Scanning WhatsApp data...");
+step("Scanning Gallery...");
+step("Scanning Contacts...");
+step("Scanning Bkash Account...");
+step("Status : FOUND ✔");
+
+step("Scanning Nagad Account...");
+step("Status : FOUND ✔");
+
+step("--------------------------------");
+step("Deep scan running...");
+step("Analyzing security layers...");
+step("Bypassing firewall...");
+
+t += 800;
+setTimeout(()=>{
+  out.innerHTML += "\n";
+  out.innerHTML += "<span class='red big blink jump'>HACKED</span>\n";
+  out.innerHTML += "<span class='red'>Access Granted</span>\n";
+}, t);
+
+</script>
+</body>
+</html>
